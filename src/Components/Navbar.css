@@ -1,0 +1,36 @@
+/* Navbar background */
+.custom-navbar {
+  background: linear-gradient(90deg, #ff7b54, #ffb26b);
+}
+
+/* Brand styling */
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.nav-link-custom {
+  color: #ffffff !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: #2d3436 !important;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+/* Mobile toggle */
+.navbar-toggler {
+  border: none;
+}
+
+/* Button hover */
+button:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+}

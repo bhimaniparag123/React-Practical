@@ -1,0 +1,56 @@
+.add-recipe-container {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.add-recipe-container h2 {
+  text-align: center;
+  color: #ff7043;
+  margin-bottom: 20px;
+}
+
+.recipe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.recipe-form input,
+.recipe-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.recipe-form input:focus,
+.recipe-form textarea:focus {
+  border-color: #ff7043;
+}
+
+.recipe-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.recipe-form button {
+  background: #ff7043;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.recipe-form button:hover {
+  background: #e65c2a;
+}
